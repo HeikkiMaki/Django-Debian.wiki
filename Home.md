@@ -16,4 +16,4 @@ Gunicorn (Green Unicorn) on **WSGI**-palvelin (Web Server Geteway Interface), jo
 Django on Python-pohjainen kehitysympäristö web-sovellusten tekemiseen. Django-sovellusta voi ajaa ilman erillistä web-palvelinta. Sovelluskehtysvaiheessa palvelin käynnistää komenolla `pyhton.py runserver`. Sovelluskehtyspalvelinta ei saa käyttää tuotantotarkoituksiin, se on vain testaamista ja debuggaamista varten.
 
 ## PostgreSQL
-PostgreSQL on relaatio- ja tapahtumakäsittelytietokantapalvelin, joka tukee useita eri ohjelmointikieliä. Se toimii useiden eri sovellusten tietovarastona ja siihen on saatavilla monia laajennuksia, kuten **PostGIS**, joka on yleisin paikkatietojen käsittelyyn
+PostgreSQL on relaatio- ja tapahtumakäsittelytietokantapalvelin, joka tukee useita eri ohjelmointikieliä. Se toimii useiden eri sovellusten tietovarastona ja siihen on saatavilla monia laajennuksia, kuten **PostGIS**, joka on yleisin paikkatietojen käsittelyyn työkalu.
